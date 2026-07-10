@@ -7,13 +7,13 @@
 
 ---
 
-![Modern for Caixin 重排后的财新首页](https://evilirving.github.io/modern-for-caixin/assets/hero-home.png)
+![Modern for Caixin 重排后的财新首页](https://evilirving.github.io/chrome-modern-for-caixin-dist/assets/hero-home.png)
 
 ## 这是什么
 
 Modern for Caixin 是一个浏览器扩展，面向每天在桌面端阅读财新（`*.caixin.com`）的读者。它收起门户噪音，保留新闻的层级和重点，把财新读成一份安静的现代报刊。
 
-它不是通用阅读模式。首页和频道按头条、要闻、专栏等结构重排，文章页用窄阅读列和衬线正文重渲染，周刊保留封面与目录的杂志语境。原站仍在底下存活——登录、订阅、评论都可通过「查看原文」回到财新原页面完成。
+它不是通用阅读模式。首页和频道按头条、要闻、专栏等结构重排，文章页用窄阅读列和衬线正文重渲染，周刊保留封面与目录的杂志语境。原站仍在底下存活，登录、订阅、评论都可通过「查看原文」回到财新原页面完成。
 
 | 平台 | 状态 |
 |---|---|
@@ -30,7 +30,7 @@ Modern for Caixin 是一个浏览器扩展，面向每天在桌面端阅读财�
 
 **周刊 & 期刊**：《财新周刊》《比较》《中国改革》保留封面 → 目录的叙事，不是普通链接列表。
 
-**样式隔离**：界面挂在 Shadow DOM 里，扩展样式与财新原站互不污染。不内嵌 webfont，使用系统字体与内置子集。
+**样式隔离**：界面挂在 Shadow DOM 里，扩展样式与财新原站互不污染。中文阅读字体在本地提供，并保留系统字体回退。
 
 ## Free / Pro
 
@@ -53,11 +53,11 @@ Pro 通过离线签名授权码解锁，不需要服务器、不需要注册账�
 
 ### 商店版
 
-Chrome / Edge / Firefox 商店版上架链接准备好后会在这里更新。
+目前提供 GitHub Releases 手动安装包；商店版发布后会在这里列出对应链接。
 
 ### 手动安装（GitHub Releases）
 
-1. 在 [Releases](https://github.com/EvilIrving/modern-for-caixin/releases) 下载对应平台的 zip。
+1. 在 [Releases](https://github.com/EvilIrving/chrome-modern-for-caixin-dist/releases) 下载对应平台的 zip。
 2. 解压到本地目录（不要删除这个目录）。
 3. 浏览器打开扩展管理页：
    - Chrome / Edge：`chrome://extensions` 或 `edge://extensions`
@@ -66,16 +66,14 @@ Chrome / Edge / Firefox 商店版上架链接准备好后会在这里更新。
 
 ## 链接
 
-- [下载页（安装包 + 详细介绍）](https://evilirving.github.io/modern-for-caixin/)
-- [GitHub Releases](https://github.com/EvilIrving/modern-for-caixin/releases)
-- [隐私政策](https://evilirving.github.io/modern-for-caixin/privacy.html)
-- [问题反馈](https://github.com/EvilIrving/modern-for-caixin/issues)
+- [下载页（安装包 + 详细介绍）](https://evilirving.github.io/chrome-modern-for-caixin-dist/)
+- [GitHub Releases](https://github.com/EvilIrving/chrome-modern-for-caixin-dist/releases)
+- [隐私政策](https://evilirving.github.io/chrome-modern-for-caixin-dist/privacy.html)
+- [问题反馈](https://github.com/EvilIrving/chrome-modern-for-caixin-dist/issues)
 
 ## 免责声明
 
 本项目为**第三方、非官方**的个人项目，与财新传媒无关联，也未获得财新官方背书。扩展在浏览器本地重排页面；少数列表区块请求匿名公开 JSON 数据补全，不携带 cookie，不获取付费正文，不上传阅读内容。请在遵守财新网服务条款的前提下使用；版权内容归财新传媒所有。
-
-源码不在本仓库公开。本仓库仅用于发布安装包与分发页面。
 
 ## 许可证
 
