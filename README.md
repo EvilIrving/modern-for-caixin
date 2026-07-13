@@ -7,7 +7,7 @@
 
 ---
 
-![Modern for Caixin 重排后的财新首页](https://evilirving.github.io/chrome-modern-for-caixin-dist/assets/hero-home.png)
+![Modern for Caixin 重排后的财新首页](https://evilirving.github.io/modern-for-caixin/assets/hero-home.png)
 
 ## 这是什么
 
@@ -57,7 +57,7 @@ Pro 通过离线签名授权码解锁，不需要服务器、不需要注册账�
 
 ### 手动安装（GitHub Releases）
 
-1. 在 [Releases](https://github.com/EvilIrving/chrome-modern-for-caixin-dist/releases) 下载对应平台的 zip。
+1. 在 [Releases](https://github.com/EvilIrving/modern-for-caixin/releases) 下载对应平台的 zip。
 2. 解压到本地目录（不要删除这个目录）。
 3. 浏览器打开扩展管理页：
    - Chrome / Edge：`chrome://extensions` 或 `edge://extensions`
@@ -66,10 +66,10 @@ Pro 通过离线签名授权码解锁，不需要服务器、不需要注册账�
 
 ## 链接
 
-- [下载页（安装包 + 详细介绍）](https://evilirving.github.io/chrome-modern-for-caixin-dist/)
-- [GitHub Releases](https://github.com/EvilIrving/chrome-modern-for-caixin-dist/releases)
-- [隐私政策](https://evilirving.github.io/chrome-modern-for-caixin-dist/privacy.html)
-- [问题反馈](https://github.com/EvilIrving/chrome-modern-for-caixin-dist/issues)
+- [下载页（安装包 + 详细介绍）](https://evilirving.github.io/modern-for-caixin/)
+- [GitHub Releases](https://github.com/EvilIrving/modern-for-caixin/releases)
+- [隐私政策](https://evilirving.github.io/modern-for-caixin/privacy.html)
+- [问题反馈](https://github.com/EvilIrving/modern-for-caixin/issues)
 
 ## 免责声明
 
