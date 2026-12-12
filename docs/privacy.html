@@ -4,27 +4,110 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>隐私政策 · Modern for Caixin</title>
-  <meta name="description" content="Modern for Caixin 的隐私说明。" />
-  <link rel="canonical" href="https://evilirving.github.io/modern-for-caixin/privacy.html" />
+  <meta name="description" content="Modern for Caixin 隐私政策：本地重排财新页面，不读取财新密码或传输 cookie，不上传正文全文；可选邮箱登录与 Pro 云同步仅服务跨设备阅读配置与书架批注同步。" />
+  <link rel="canonical" href="https://caixin.onecat.work/privacy.html" />
   <style>
-    :root { --ink:#1a1a1a; --muted:#666; --line:#e5e5e5; --accent:#2f2d28; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; }
-    * { box-sizing:border-box; } body { margin:0; color:var(--ink); line-height:1.75; } .wrap { max-width:720px; margin:0 auto; padding:48px 20px 64px; } h1,h2 { color:var(--accent); } h1 { margin:0 0 10px; } h2 { margin:36px 0 12px; padding-bottom:6px; border-bottom:1px solid var(--line); font-size:20px; } p,li { color:var(--muted); } a { color:var(--accent); }
+    :root {
+      --accent: #2f2d28;
+      --ink: #1a1a1a;
+      --muted: #6b6b6b;
+      --line: #e5e5e5;
+      --wash: #fafafa;
+      --serif: "Source Han Serif SC", "Noto Serif CJK SC", "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      color: var(--ink);
+      line-height: 1.75;
+      background: #fff;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 28px;
+      font-family: var(--serif);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .brand img { width: 32px; height: 32px; display: block; }
+    h1, h2 { font-family: var(--serif); color: var(--ink); }
+    h1 { margin: 0 0 12px; font-size: 34px; line-height: 1.25; }
+    h2 { margin: 36px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--line); font-size: 20px; }
+    p, li { color: var(--muted); font-size: 15px; }
+    ul { padding-left: 1.3em; }
+    .meta { color: var(--muted); font-size: 14px; }
+    .note { border-left: 2px solid var(--accent); padding-left: 14px; margin: 20px 0; }
+    code { background: var(--wash); padding: 1px 5px; border-radius: 2px; color: var(--ink); }
   </style>
 </head>
 <body>
   <main class="wrap">
+    <a class="brand" href="./landing.html">
+      <img src="./assets/icon-128.png" alt="" />
+      <span>Modern for Caixin</span>
+    </a>
     <h1>隐私政策</h1>
-    <p>最后更新：2026 年 7 月 14 日</p>
-    <h2>我们如何使用信息</h2>
-    <p>Modern for Caixin 会在你访问财新时使用当前页面的信息来提供阅读界面。阅读设置，以及你主动使用的阅读功能所产生的数据，保存在自己的浏览器中。</p>
-    <h2>不会做什么</h2>
-    <p>我们不会把你的阅读记录、文章内容或账号信息用于广告、出售或与本产品无关的用途。不会替你处理登录、订阅、购买或评论。</p>
-    <h2>你的选择</h2>
-    <p>你可以随时停用或移除扩展；移除扩展后，可以在浏览器中清除相应的本地数据。</p>
-    <h2>第三方关系</h2>
-    <p>Modern for Caixin 是独立的非官方项目，与财新传媒无隶属、赞助或背书关系。你能看到的内容仍由你的财新账号和订阅决定。</p>
-    <h2>联系我们</h2>
-    <p>如有隐私或安全问题，请通过 <a href="https://github.com/EvilIrving/modern-for-caixin/issues">项目支持页面</a> 联系。</p>
+    <p class="meta">Modern for Caixin · 最后更新：2026-12-13</p>
+
+    <p class="note">
+      Modern for Caixin 在浏览器本地重排财新页面。未登录扩展账号时，所有排版与本地状态都在浏览器内运行，不向自建服务发送任何个人数据。当你主动登录扩展邮箱账号并启用 Pro 服务时，扩展会通过加密连接与 <code>caixin-api.onecat.work</code> 通信，用于身份验证、Pro 权益核验与阅读配置跨设备同步。所有数据均不用于广告、分析画像或向无关第三方出售。
+    </p>
+
+    <h2>扩展不会收集或触碰的信息</h2>
+    <ul>
+      <li>不读取、不保存、不上传你在财新网（<code>*.caixin.com</code>）的密码、登录凭据、cookie 或财新订阅支付信息。</li>
+      <li>不上传财新文章完整正文、评论、页面截图或原始页面 HTML。</li>
+      <li>不使用遥测、行为埋点、广告 SDK 或第三方统计脚本。</li>
+    </ul>
+
+    <h2>本地页面重排</h2>
+    <p>
+      扩展仅在匹配 <code>*.caixin.com</code> 的网页上运行，读取当前已渲染的页面 DOM（标题、正文、列表、图片与版面结构），在本地 Shadow DOM 中生成阅读界面。少数页面的空列表区块会请求财新的匿名公开 JSON 接口补全，请求使用 <code>credentials: "omit"</code>，不携带财新 cookie。扩展在本地读取页面上的财新昵称仅用于在顶栏镜像显示登录状态，不会保存或外传。
+    </p>
+
+    <h2>可选账号登录、Pro 购买与跨设备云同步</h2>
+    <p>
+      核心阅读版面默认免登录使用。如果你在扩展弹窗中选择登录账号或开通 Pro，<code>https://caixin-api.onecat.work</code> 会按最小必要范围处理以下数据：
+    </p>
+    <ul>
+      <li><strong>邮箱地址与登录会话</strong>：用于发送 6 位邮箱验证码、签发会话令牌（保存在浏览器本地 <code>chrome.storage.local</code>）并绑定你的 Pro 授权证书。</li>
+      <li><strong>支付与兑换记录</strong>：当你通过支付宝一次性买断 Pro 或输入兑换码时，服务端仅记录订单号、商品权益状态与授权时间；支付过程由支付宝及支付通道处理，扩展与服务端均不接触银行卡号或支付密码。</li>
+      <li><strong>Pro 云同步数据</strong>：仅对已登录的 Pro 账号启用，用于在不同电脑间同步版面偏好（字号、字体、主题、阅读密度、顶栏频道顺序）、书架收藏与阅读进度（文章链接、标题、进度百分比）、最近阅读条目索引，以及你主动标记的高亮句段与个人批注。</li>
+    </ul>
+
+    <h2>数据删除与退出控制</h2>
+    <p>
+      你随时可以在扩展弹窗中点击「退出」断开当前设备的云端连接，或点击「注销」直接删除服务端保存的邮箱账号、会话记录及全部云同步副本。卸载扩展会自动清除浏览器本地存储的数据。
+    </p>
+
+    <h2>权限用途</h2>
+    <ul>
+      <li><code>*://*.caixin.com/*</code>：读取当前打开的财新网页 DOM 并挂载本地阅读界面，不访问其他第三方浏览站点。</li>
+      <li><code>https://caixin-api.onecat.work/*</code>：仅用于你在扩展内主动触发的邮箱验证码登录、Pro 权益校验及 Pro 跨设备云同步。</li>
+      <li><code>storage</code>：在浏览器本地保存版面设置、书架、历史索引、高亮批注、登录令牌与本地离线验签的 Pro 授权证书。</li>
+    </ul>
+
+    <h2>付费内容边界与第三方声明</h2>
+    <p>
+      Modern for Caixin 不解锁财新付费正文，不绕过登录、订阅或付费墙。你能看到什么文章内容，仍由你与财新之间的账号登录状态和订阅权限决定。扩展内的 Pro 买断仅解锁本扩展自身的排版定制、书架批注与跨设备同步功能，与财新网订阅无关。
+    </p>
+    <p>
+      Modern for Caixin 是独立的第三方非官方项目，与财新传媒无隶属、合作或官方背书关系。请在遵守财新网服务条款的前提下使用。
+    </p>
+
+    <h2>联系方式</h2>
+    <p>
+      如有隐私或数据相关问题，可通过公开仓库 Issue 联系：<a href="https://github.com/EvilIrving/modern-for-caixin/issues">github.com/EvilIrving/modern-for-caixin/issues</a>。
+    </p>
+
     <p><a href="./landing.html">返回 Modern for Caixin</a></p>
   </main>
 </body>

@@ -5,18 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>Modern for Caixin · 把财新读成一份安静的现代报刊</title>
-  <meta name="description" content="Modern for Caixin 是面向财新读者的浏览器扩展，让首页更清爽，长文更专注。支持 Chrome、Edge、Firefox。" />
-  <meta name="keywords" content="财新, Caixin, 财新网, 浏览器扩展, 阅读模式, 中文排版" />
-  <meta name="author" content="EvilIrving" />
-  <link rel="canonical" href="https://evilirving.github.io/modern-for-caixin/" />
+  <meta name="description" content="Modern for Caixin 是面向财新读者的桌面浏览器扩展：首页与频道按重要度重排，长文更专注，支持书架、高亮批注、排版定制与跨设备云同步。" />
+  <meta name="keywords" content="财新, Caixin, 财新网, 财新周刊, 浏览器扩展, Chrome 扩展, Edge 扩展, Firefox 扩展, 阅读模式, 中文排版, Manifest V3" />
+  <meta name="author" content="onecat" />
+  <link rel="canonical" href="https://caixin.onecat.work/" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#2f2d28" />
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Modern for Caixin · 把财新读成一份安静的现代报刊" />
-  <meta property="og:description" content="面向财新读者的浏览器扩展。页面更清爽，长文更专注，支持 Chrome、Edge、Firefox。" />
-  <meta property="og:url" content="https://evilirving.github.io/modern-for-caixin/" />
-  <meta property="og:image" content="https://evilirving.github.io/modern-for-caixin/assets/og-image.png" />
+  <meta property="og:description" content="面向财新读者的浏览器扩展。首页与频道按重要度重排，长文更专注，支持书架、批注与跨设备云同步。" />
+  <meta property="og:url" content="https://caixin.onecat.work/" />
+  <meta property="og:image" content="https://caixin.onecat.work/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:locale" content="zh_CN" />
@@ -24,8 +24,8 @@
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Modern for Caixin · 把财新读成一份安静的现代报刊" />
-  <meta name="twitter:description" content="让财新首页更清爽，长文更专注。浏览器扩展，支持 Chrome、Edge、Firefox。" />
-  <meta name="twitter:image" content="https://evilirving.github.io/modern-for-caixin/assets/og-image.png" />
+  <meta name="twitter:description" content="让财新首页更清爽，长文更专注。桌面浏览器扩展，支持 Chrome、Edge、Firefox。" />
+  <meta name="twitter:image" content="https://caixin.onecat.work/assets/og-image.png" />
 
   <script type="application/ld+json">
   {
@@ -34,11 +34,12 @@
     "name": "Modern for Caixin",
     "applicationCategory": "BrowserApplication",
     "operatingSystem": "Chrome, Edge, Firefox",
-    "softwareVersion": "0.9.0",
-    "description": "Modern for Caixin 是面向财新读者的浏览器扩展，让首页更清爽，长文更专注。",
-    "url": "https://github.com/EvilIrving/modern-for-caixin",
+    "softwareVersion": "1.0.0",
+    "description": "面向财新读者的桌面浏览器扩展，按重要度重排首页与频道，提供安静的现代报刊长文版面。",
+    "url": "https://caixin.onecat.work/",
     "downloadUrl": "https://github.com/EvilIrving/modern-for-caixin/releases",
-    "author": { "@type": "Person", "name": "EvilIrving" }
+    "author": { "@type": "Organization", "name": "onecat" },
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" }
   }
   </script>
   <script type="application/ld+json">
@@ -51,7 +52,7 @@
         "name": "Modern for Caixin 是什么？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Modern for Caixin 是面向财新读者的浏览器扩展，为 caixin.com 叠加一层阅读优先的现代报刊界面。"
+          "text": "Modern for Caixin 是面向财新读者的桌面浏览器扩展，为 caixin.com 叠加一层阅读优先的现代报刊界面。"
         }
       },
       {
@@ -59,15 +60,15 @@
         "name": "它会解锁财新付费文章吗？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "你能看到什么内容，仍由你的财新账号和订阅权限决定。扩展只重排当前页面中已经呈现的内容。"
+          "text": "不会。你能看到什么内容，仍由你的财新账号和订阅权限决定。扩展只重排当前页面中已经呈现的内容。"
         }
       },
       {
         "@type": "Question",
-        "name": "它会上传我的阅读内容吗？",
+        "name": "它会上传我的财新账号或文章正文吗？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "不会。阅读设置和你主动使用的功能数据保存在自己的浏览器中，不用于广告或分析。"
+          "text": "不会。页面重排在浏览器本地完成，不读取财新密码，不传输财新 cookie，也不上传文章完整正文。可选的邮箱登录与 Pro 云同步仅用于同步你的排版偏好、书架收藏与高亮批注。"
         }
       },
       {
@@ -75,7 +76,7 @@
         "name": "支持哪些浏览器？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "当前提供桌面 Chrome、Edge 和 Firefox 的安装包。"
+          "text": "支持桌面端 Chrome、Edge 和 Firefox。"
         }
       }
     ]
@@ -242,16 +243,6 @@
       border-radius: 2px;
       color: var(--ink);
     }
-    pre {
-      background: var(--wash);
-      border: 1px solid var(--line);
-      border-radius: 2px;
-      padding: 14px 16px;
-      overflow-x: auto;
-      font-size: 13px;
-      line-height: 1.7;
-    }
-    pre code { background: none; padding: 0; }
     .list { margin: 0; padding-left: 1.2em; color: var(--muted); font-size: 15px; }
     .list li { margin: 6px 0; }
 
@@ -276,9 +267,10 @@
     <div class="wrap wide">
       <span class="logo"><img class="logo-mark" src="./assets/icon-128.png" alt="" />Modern for Caixin</span>
       <nav class="nav-links" aria-label="主导航">
+        <a href="#pro">Free 与 Pro</a>
         <a href="#install">安装</a>
         <a href="./privacy.html">隐私</a>
-        <a href="https://github.com/EvilIrving/modern-for-caixin">GitHub</a>
+        <a href="https://github.com/EvilIrving/modern-for-caixin">发布仓库</a>
       </nav>
     </div>
   </header>
@@ -291,11 +283,11 @@
         Modern for Caixin 面向每天读财新的桌面读者。它收起门户噪音，保留新闻的层级和重点，让首页更清爽，长文更专注。
       </p>
       <div class="actions">
-        <a class="cta primary" href="https://github.com/EvilIrving/modern-for-caixin/releases">下载安装包</a>
-        <a class="cta" href="#install">安装方式</a>
-        <a class="cta" href="https://github.com/EvilIrving/modern-for-caixin/issues">反馈问题</a>
+        <a class="cta primary" href="https://github.com/EvilIrving/modern-for-caixin/releases">下载发布包</a>
+        <a class="cta" href="#pro">了解 Free 与 Pro</a>
+        <a class="cta" href="./privacy.html">隐私说明</a>
       </div>
-      <p class="note">提供桌面 Chrome、Edge 和 Firefox 的安装包。</p>
+      <p class="note">支持 Chrome Web Store 安装与 GitHub Releases 离线包手动加载。</p>
 
       <figure class="hero-shot">
         <img src="./assets/hero-home.png" alt="Modern for Caixin 重排后的财新首页：头条、要闻分区，衬线标题，1px 细线分隔" loading="lazy" />
@@ -304,84 +296,84 @@
     </div>
 
     <section>
-      <h2 class="section">它适合谁</h2>
-      <p>
-        Modern for Caixin 适合在桌面浏览器里长期阅读财新的用户：订阅读者、财经从业者、研究者，以及希望把网页读成一份清爽报刊的人。
-      </p>
-    </section>
-
-    <section>
       <h2 class="section">功能特性</h2>
       <div class="grid">
         <div class="feature">
-          <h3>首页和频道更清爽</h3>
-          <p>按头条、要闻、专栏等结构重排，保留重要度，减少拥挤感。</p>
+          <h3>首页和频道按重要度重排</h3>
+          <p>按头条、要闻、专栏等编辑结构分级呈现，覆盖 23 个子域与栏目，减少拥挤感。</p>
         </div>
         <div class="feature">
           <h3>长文更专注</h3>
-          <p>文章页使用窄阅读列、衬线正文和稳定行距，让阅读节奏更像报刊。</p>
+          <p>文章页使用窄阅读列、宋体衬线正文和稳定行距，让阅读节奏回归纸刊。</p>
         </div>
         <div class="feature">
           <h3>周刊保留出版物感</h3>
-          <p>封面、分栏目录、往期网格按杂志语境呈现，而不是普通列表。</p>
+          <p>《财新周刊》《比较》《中国改革》保留封面、分栏目录与往期网格。</p>
         </div>
         <div class="feature">
-          <h3>阅读更稳定</h3>
-          <p>阅读界面独立呈现，让页面更安静，也保留原网站的正常使用方式。</p>
+          <h3>书架、批注与云同步</h3>
+          <p>Pro 支持字号字体主题调节、待读书架、句子高亮批注、Markdown 导出及多设备云同步。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pro">
+      <h2 class="section">Free 与 Pro</h2>
+      <div class="grid">
+        <div class="feature">
+          <h3>Free · 默认阅读版面（免费）</h3>
+          <p>无需注册登录。安装即获得全站首页与频道重排、文章页报刊排版、周刊目录视图、Shadow DOM 样式隔离与「查看原文」切换。</p>
+        </div>
+        <div class="feature">
+          <h3>Pro · 排版定制与跨设备同步（¥30 买断）</h3>
+          <p>一次买断，无订阅续费。解锁字号/字体/暗色主题/密度定制、统一书架、高亮批注库、文章目录与导出、顶栏频道排序，以及邮箱账号跨设备云同步。</p>
         </div>
       </div>
     </section>
 
     <section>
-      <h2 class="section">安心使用</h2>
-      <div class="redline">你能看到什么内容，仍由你的财新账号和订阅权限决定。</div>
-      <div class="redline">登录、购买、评论和核对原文，仍回到财新原页面完成。</div>
-      <div class="redline">阅读设置和你主动使用的功能数据保存在自己的浏览器中，不用于广告或分析。</div>
+      <h2 class="section">边界与隐私</h2>
+      <div class="redline">你能看到什么文章内容，仍由你的财新账号和订阅权限决定；扩展不解锁任何付费正文。</div>
+      <div class="redline">财新登录、订阅购买、发表评论与核对原文，均通过「查看原文」回到财新原页面完成。</div>
+      <div class="redline">页面重排在浏览器本地完成，不读取财新密码，不传输财新 cookie，也不上传文章完整正文。</div>
+      <p style="margin-top: 14px;"><a href="./privacy.html">阅读完整隐私政策</a></p>
     </section>
 
     <section id="install">
-      <h2 class="section">安装</h2>
+      <h2 class="section">安装渠道</h2>
       <div class="step">
-        <h3>下载安装包</h3>
-        <p>在 <a href="https://github.com/EvilIrving/modern-for-caixin/releases">安装包页面</a> 下载适合浏览器的版本，并按照页面说明完成安装。</p>
+        <h3>Chrome Web Store</h3>
+        <p>桌面 Chrome 与 Chromium 系浏览器可直接从 Chrome 应用商店安装，自动接收版本更新。</p>
       </div>
-    </section>
-
-    <section>
-      <h2 class="section">权限与隐私</h2>
-      <p>
-        扩展只服务财新页面，用于提供阅读界面并保存你的阅读设置。你的设置和主动使用的功能数据保存在自己的浏览器中，不用于广告或分析。
-      </p>
-      <ul class="list">
-        <li>不上传浏览历史或阅读记录。</li>
-        <li>不把文章内容、账号信息或阅读记录用于广告或销售。</li>
-        <li>不替你管理账号、订阅或支付。</li>
-      </ul>
-      <p style="margin-top: 14px;"><a href="./privacy.html">查看完整隐私政策</a></p>
+      <div class="step">
+        <h3>GitHub Releases</h3>
+        <p>公开发布仓库提供 Chrome、Edge、Firefox 安装包与更新日志，下载解压后可在扩展管理页加载。</p>
+      </div>
     </section>
 
     <section>
       <h2 class="section">常见问题</h2>
       <div class="faq-item">
         <h3>这是财新官方产品吗？</h3>
-        <p>不是。Modern for Caixin 是第三方、非官方项目，与财新传媒无关联，也未获得财新官方背书。</p>
+        <p>不是。Modern for Caixin 是独立的第三方非官方项目，与财新传媒无关联，也未获得财新官方背书。</p>
       </div>
       <div class="faq-item">
-        <h3>和通用阅读模式有什么不同？</h3>
-        <p>通用阅读模式通常只抽取正文。Modern for Caixin 会按财新页面结构处理首页、频道、文章和周刊，保留新闻层级。</p>
+        <h3>Pro 买断包含财新网会员订阅吗？</h3>
+        <p>不包含。¥30 买断仅解锁本扩展自身的排版定制、书架批注与多设备云同步能力；财新网付费文章仍需你自行拥有财新通或数据通订阅权限。</p>
       </div>
       <div class="faq-item">
-        <h3>免费版能用多久？</h3>
-        <p>核心阅读体验永久免费。商店版会先保持这个清爽默认，不做设置面板。</p>
+        <h3>不登录邮箱能正常使用吗？</h3>
+        <p>可以。默认免费阅读版面以及离线授权码激活均无需登录邮箱；只有需要在线购买或跨电脑同步书架、批注与设置时才需邮箱验证码登录。</p>
       </div>
     </section>
   </main>
 
   <footer>
     <div class="wrap wide">
-      © 2026 EvilIrving · 保留所有权利 ·
-      <a href="https://github.com/EvilIrving/modern-for-caixin">GitHub</a> ·
-      <a href="./privacy.html">隐私政策</a>
+      © 2026 onecat ·
+      <a href="https://github.com/EvilIrving/modern-for-caixin">发布仓库</a> ·
+      <a href="./privacy.html">隐私政策</a> ·
+      <a href="https://github.com/EvilIrving/modern-for-caixin/issues">问题反馈</a>
     </div>
   </footer>
 </body>

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://evilirving.github.io/modern-for-caixin/sitemap.xml
+Sitemap: https://caixin.onecat.work/sitemap.xml
